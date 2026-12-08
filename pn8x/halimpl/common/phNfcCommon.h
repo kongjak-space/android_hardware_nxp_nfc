@@ -33,7 +33,11 @@
 #include <pthread.h>
 #include <semaphore.h>
 
+#if defined(__LP64__)
+#define FW_LIB_ROOT_DIR "/vendor/lib64/"
+#else
 #define FW_LIB_ROOT_DIR "/vendor/lib/"
+#endif
 #define FW_BIN_ROOT_DIR "/vendor/firmware/"
 #define FW_LIB_EXTENSION ".so"
 #define FW_BIN_EXTENSION ".bin"
